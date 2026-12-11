@@ -7,7 +7,7 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
-| @LOGIN_WORKER | Worker | <nom prénom> |
+| @deborahkaris | Worker | BAYIHE Karis |
 | @JusteSteve | Plateforme | TEZEMPA Sylvain |
 | @JusteSteve | CI & Ops | TEZEMPA Sylvain |
 

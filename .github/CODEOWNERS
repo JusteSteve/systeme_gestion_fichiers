@@ -8,7 +8,7 @@
 /api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @deborahkaris
 
 # Rôle 3 — Plateforme
 /infra/                  @JusteSteve
@@ -20,6 +20,7 @@
 /observability/          @JusteSteve
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @JusteSteve @JusteSteve
-/tests/                  @LOGIN_API @LOGIN_WORKER @JusteSteve @JusteSteve
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @JusteSteve @JusteSteve
+/docs/                   @LOGIN_API @deborahkaris @JusteSteve @JusteSteve
+/tests/                  @LOGIN_API @deborahkaris @JusteSteve @JusteSteve
+/RENDU.md                @LOGIN_API @deborahkaris @JusteSteve @JusteSteve
+

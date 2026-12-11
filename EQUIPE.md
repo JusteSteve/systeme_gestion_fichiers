@@ -6,10 +6,11 @@
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @ANGOjoel | API | <ANGO Joël> |
 | @deborahkaris | Worker | BAYIHE Karis |
 | @JusteSteve | Plateforme | TEZEMPA Sylvain |
 | @JusteSteve | CI & Ops | TEZEMPA Sylvain |
+
 
 <!--
 Règles :

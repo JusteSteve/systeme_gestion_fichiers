@@ -6,8 +6,6 @@
 ## Rôle(s)
 
 <!-- API / Worker / Plateforme / CI & Ops -->
-Plateforme
-CI & Ops
 
 ## Ce que j'ai livré
 

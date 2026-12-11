@@ -7,9 +7,12 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @LOGIN_API | API | <nom prénom> |
-| @deborahkaris | Worker | Karis BAYIHE |
+| @deborahkaris | Worker | BAYIHE Karis |
 | @LOGIN_INFRA | Plateforme | <nom prénom> |
 | @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @deborahkaris | Worker | BAYIHE Karis |
+| @JusteSteve | Plateforme | TEZEMPA Sylvain |
+| @JusteSteve | CI & Ops | TEZEMPA Sylvain |
 
 <!--
 Règles :

@@ -7,9 +7,10 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @ANGOjoel | API | <ANGO Joël> |
-| @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @deborahkaris | Worker | BAYIHE Karis |
+| @JusteSteve | Plateforme | TEZEMPA Sylvain |
+| @JusteSteve | CI & Ops | TEZEMPA Sylvain |
+
 
 <!--
 Règles :

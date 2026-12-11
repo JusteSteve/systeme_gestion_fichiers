@@ -8,18 +8,21 @@
 /api/                    @ANGOjoel
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @deborahkaris
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @JusteSteve
+/compose.yml             @JusteSteve
+/stack.yml               @JusteSteve
 
 # Rôle 4 — CI & Ops
-/.github/workflows/      @LOGIN_OPS
-/observability/          @LOGIN_OPS
+/.github/workflows/      @JusteSteve
+/observability/          @JusteSteve
 
 # Fichiers communs : toute l'équipe
-/docs/                   @ANGOjoel @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/tests/                  @ANGOjoel @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/RENDU.md                @ANGOjoel @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+
+
+/docs/                   @ANGOjoel  @deborahkaris @JusteSteve @JusteSteve
+/tests/                  @ANGOjoel @deborahkaris @JusteSteve @JusteSteve
+/RENDU.md                @ANGOjoel @deborahkaris @JusteSteve @JusteSteve
+

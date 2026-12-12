@@ -111,3 +111,22 @@ jobs:
             exit 0
           fi
           for r in $RESULTS; do [ "$r" = "success" ] || exit 1; done
+  # Notification Discord du résultat de la CI (salon #ci-alertes).
+  # Volontairement hors des needs de ci-ok : si Discord est injoignable,
+  # la CI ne doit pas échouer pour autant.
+  notify:
+    needs: [ci-ok]
+    if: always() && (github.event_name == 'push' || needs.ci-ok.result == 'failure')
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Notifier Discord
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          RESULT: ${{ needs.ci-ok.result }}
+        run: |
+          if [ "$RESULT" = "success" ]; then ICON="✅"; else ICON="❌"; fi
+          MSG="$ICON CI **$RESULT** — $GITHUB_REPOSITORY, branche $GITHUB_REF_NAME, par $GITHUB_ACTOR
+          Commit ${GITHUB_SHA::7} · [Voir le run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
+          curl -sS -X POST -H "Content-Type: application/json" \
+            -d "$(jq -n --arg content "$MSG" '{content: $content}')" \
+            "$DISCORD_WEBHOOK_URL"
